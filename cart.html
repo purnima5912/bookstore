@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shopping Cart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<img id="background" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD86HiEkRjiKGVu6VCGTzMTG2qPT6Cx86VWg&s">
+<div class="container">
+  
+  <div class="cart-section">
+    <div class="cart-header">
+      <h1>Shopping Cart</h1>
+      <span>2 Items</span>
+    </div>
+
+    <div class="table-head">
+      <span>BOOK DETAILS</span>
+      <span>QUANTITY</span>
+      <span>PRICE</span>
+      <span>TOTAL</span>
+    </div>
+
+    <div class="cart-item">
+      <div class="book-info">
+        <img src="https://images-na.ssl-images-amazon.com/images/I/81OthjkJBuL.jpg" alt="">
+        <div>
+          <h3>The Book Thief</h3>
+          <p>Markus Zusak</p>
+          <a href="#">Remove</a>
+        </div>
+      </div>
+
+      <div class="quantity">
+        <button>-</button>
+        <input type="text" value="1">
+        <button>+</button>
+      </div>
+
+      <div class="price">₹499</div>
+      <div class="total">₹499</div>
+    </div>
+
+    <div class="cart-item">
+      <div class="book-info">
+        <img src="https://images-na.ssl-images-amazon.com/images/I/91bYsX41DVL.jpg" alt="">
+        <div>
+          <h3>Atomic Habits</h3>
+          <p>James Clear</p>
+          <a href="#">Remove</a>
+        </div>
+      </div>
+
+      <div class="quantity">
+        <button>-</button>
+        <input type="text" value="1">
+        <button>+</button>
+      </div>
+
+      <div class="price">₹599</div>
+      <div class="total">₹599</div>
+    </div>
+
+    <div class="continue">
+      <a href="catalogue.html">← Continue Shopping</a>
+    </div>
+  </div>
+
+  <div class="summary-section">
+    <h2>Order Summary</h2>
+
+    <div class="summary-row">
+      <span>Items (2)</span>
+      <span>₹1,098</span>
+    </div>
+
+    <div class="shipping">
+      <label>Shipping</label>
+      <select>
+        <option>Standard Delivery - ₹50</option>
+      </select>
+    </div>
+
+    <div class="promo">
+      <label>PROMO CODE</label>
+      <input type="text" placeholder="Enter your code">
+      <button class="apply">APPLY</button>
+    </div>
+
+    <div class="summary-row total-cost">
+      <span>Total Cost</span>
+      <span>₹1,148</span>
+    </div>
+
+    <button class="checkout">CHECKOUT</button>
+  </div>
+
+</div>
+
+</body>
+</html>

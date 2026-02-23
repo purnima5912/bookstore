@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration page</title>
+    <link rel="stylesheet" href="s1.css">
+</head>
+<body>
+    <header>
+        <nav>
+          <ul>
+            <li><a href="homepage.html">HOME</a></li>
+            <li><a href="catalogue.html">CATALOGUE</a></li>
+            <li><a href="cart.html">CART</a></li>
+            <li><a href="login.html">LOGIN</a></li>
+            <li><a href="registration.html">REGISTER</a></li>
+            <li><a href="biodata.html">BIODATA</a></li>
+          </ul>
+        </nav>
+    </header>
+    <img id="background"src="https://images.rawpixel.com/image_800/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvcm0yNjMtYWRqLTM0LWEta3pwaHQ1ZmouanBn.jpg">
+
+    <div class="register">
+       <h1>Create Your Reader Account</h1>
+
+       <h2>Join our reading community</h2>
+
+       <input id="name" type="text" placeholder="Full Name">
+
+       <input id="email" type="text" placeholder="Email Address">
+
+       <input id="password" type="password" placeholder="Create Password">
+
+       <select id="pref">
+        <option value="" disabled selected hidden>Reading Preference</option>
+        <option>Casual Reader</option>
+        <option>Daily Reader</option>
+        <option>Weekend Reader</option>
+        <option>Ocassional Reader</option>
+       </select>
+
+       <select id="genre">
+        <option value="" disabled selected hidden>Favorite Genre</option>
+        <option>Fiction</option>
+        <option>Historical</option>
+        <option>Fantasy</option>
+        <option>Self-Help</option>
+       </select>
+       <br>
+       <label id="check">
+        <input type="checkbox">Send me personalized reading recommendations
+       </label>
+       <br>
+       <button>
+        Register
+       </button>
+
+       <p>Already a member? <a id="login"href="login.html">Login</a></p>
+    </div>
+</body>
+</html>

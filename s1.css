@@ -1,0 +1,397 @@
+.fiction{
+    background-color:rgb(239, 229, 213);
+}
+
+nav{
+    background-color:rgb(64, 47, 24);
+}
+
+nav ul{
+    list-style:none;
+    display: flex;
+    gap:60px;
+    justify-content:center;
+    padding:18px 0;
+    margin:0;
+}
+
+nav a{
+    color:white;
+    font-size:25px;
+    text-decoration:none;
+}
+
+#nav{
+    background-color:rgb(210, 149, 70);
+    height:50px;
+    font-size:20px;
+}
+
+nav p{
+    color:white;
+    font-size:10px;
+    margin-top:3px;
+    margin-left:4px;
+}
+.container{
+    display:flex;
+    justify-content: space-between;
+}
+
+#box1{
+    margin-left:50px;
+    background-color:rgb(62, 55, 34);
+    height:248px;
+    width:820px;
+    color:white;
+    font-size:25px;
+    font-family:'Times New Roman', Times, serif;
+    border-radius:50px;
+    margin-top:50px;
+    padding-top:5px;
+    padding-left:18px;
+}
+
+#image{
+    position:absolute;
+    left:33%;
+    top:15.5%;
+    height:255px;
+    width:430px;
+    border-radius:50px;
+}
+
+#box2{
+    height:275px;
+    width:360px;
+    background-color:rgb(72, 36, 24);
+    margin-right:50px;
+    margin-top:45px;
+    border-radius:40px;
+}
+
+#fantasy{
+    height:160px;
+    width:130px;
+    position:absolute;
+    top:24%;
+    right:10.5%;
+}
+
+#text{
+    position:relative;
+    color:white;
+    top:145px;
+    left:18px;
+}
+
+#one{
+    line-height:0.1;
+}
+
+#two{
+    line-height:0.6;
+    font-size:20px;
+    font-weight:700;
+}
+
+#three{
+    line-height:0.6;
+}
+
+#B{
+    width:90px;
+    border-radius:50px;
+    background-color:rgb(72,36,24);
+    border-color:rgb(247, 238, 227);
+    border-style:solid;
+    margin:3px;
+    position:relative;
+    left:3px;
+    bottom:10px;
+}
+
+.container1{
+    display:flex; 
+}
+
+.box3{
+    position:relative;
+    display:inline;
+    background-color:rgba(199, 167, 119, 0.721);
+    height:270px;
+    width:400px;
+    margin-left:50px;
+    margin-top:20px;
+    border-radius:50px;
+}
+
+#onep{
+    position:absolute;
+    color:white;
+    top:13%;
+    left:65%;
+    font-size:25px;
+
+}
+
+#twop{
+    position:absolute;
+    color:white;
+    top:16%;
+    left:65%;
+    font-size:50px;
+    font-weight:700;
+}
+
+#threep{
+    position:absolute;
+    color:white;
+    top:46%;
+    left:65%;
+    font-size:25px;
+}
+
+#buttonp{
+    position:absolute;
+    width:120px;
+    background-color:rgba(196, 161, 106, 0.721);
+    top:64%;
+    left:65%;
+    border-radius:50px;
+    border-color:white;
+    border-style: solid;
+}
+
+#author{
+    height:270px;
+    width:250px;
+    border-radius:50px;
+}
+
+.box4{
+    position:relative;
+    display:inline;
+    background-color:rgb(180, 103, 65);
+    height:270px;
+    width:400px;
+    margin-left:44px;
+    margin-top:20px;
+    border-radius:50px;
+   
+}
+
+#history{
+    height:170px;
+    width:150px;
+    position:absolute;
+    left:48%;
+    z-index:2;
+    top:19%;
+}
+
+#his1{
+    position:absolute;
+    top:18%;
+    left:6%;
+    color:white;
+    font-size:20px;
+}
+
+#his2{
+    position:absolute;
+    top:29%;
+    left:6%;
+    color:white;
+    font-size:25px;
+    font-weight:700;
+}
+
+#his3{
+    position:absolute;
+    top:45%;
+    left:6%;
+    color:white;
+    font-size:20px;
+}
+
+#his4{
+    position:absolute;
+    top:58%;
+    left:6%;
+    background-color:rgb(180,103,65);
+    color:white;
+    width:120px;
+    border-radius:50px;
+    border-color: white;
+    border-style: solid;
+}
+
+.box5{
+    position:relative;
+    display:inline;
+    background-color:rgb(230, 207, 180);
+    height:270px;
+    width:360px;
+    margin-left:120px;
+    margin-top:20px;
+    border-radius:50px;
+
+}
+
+#fiction{
+    position:absolute;
+    height:250px;
+    width:200px;
+    top:3%;
+    left:40%;
+    border-radius:50px;
+}
+
+#fic1{
+    position:absolute;
+    top:18%;
+    left:6%;
+    color:white;
+    font-size:20px;
+}
+
+#fic2{
+    position:absolute;
+    top:29%;
+    left:6%;
+    color:white;
+    font-size:25px;
+    font-weight:700;
+}
+
+#fic3{
+    position:absolute;
+    top:45%;
+    left:6%;
+    color:white;
+    font-size:20px;
+}
+
+#fic4{
+    position:absolute;
+    top:58%;
+    left:6%;
+    background-color:rgb(230,207,180);
+    color:white;
+    width:120px;
+    border-radius:50px;
+    border-color: white;
+    border-style: solid;
+}
+
+html,body{
+    height:100%;
+    margin:0;
+}
+
+#background{
+    position: relative;
+   object-fit:cover;
+   height:100vh;
+   width:100vw;
+   filter:brightness(1);
+   }
+
+
+.register{
+    position:absolute;
+    height:500px;
+    width:440px;
+    top:25%;
+    left:33%;
+    background-color:rgb(245, 240, 240);
+    border-radius:25px;
+    text-align:center;
+    color:rgb(107, 84, 53);
+    font-size:15px;
+    box-shadow:0px 0px 1px 1px;
+}
+
+#name{
+    padding:4px 4px 4px 4px;
+    height:30px;
+    width:380px;
+    font-size:20px;
+    border-radius:4px;
+    margin-top:2px;
+    border:1px solid  rgb(187, 170, 149);
+}
+
+#email{
+    padding:4px 4px 4px 4px;
+    height:30px;
+    width:380px;
+    font-size:20px;
+    border-radius:4px;
+    margin-top:14px;
+    border:1px solid  rgb(187, 170, 149);
+}
+
+#password{
+    padding:4px 4px 4px 4px;
+    height:30px;
+    width:380px;
+    font-size:20px;
+    border-radius:4px;
+    margin-top:14px;
+    border:1px solid  rgb(187, 170, 149);
+}
+
+#name::placeholder{
+    color:rgb(107, 84, 53);
+}
+
+#email::placeholder{
+    color:rgb(107, 84, 53);
+}
+
+#password::placeholder{
+    color:rgb(107, 84, 53);
+}
+
+#pref{
+    padding:4px 4px 4px 4px;
+    height:35px;
+    width:385px;
+    font-size:20px;
+    border-radius:4px;
+    border-color: rgb(187, 170, 149);
+    margin-top:14px;
+    color:rgb(107, 84, 53);
+}
+
+#genre{
+    padding:4px 4px 4px 4px;
+    height:35px;
+    width:385px;
+    font-size:20px;
+    border-radius:4px;
+    border-color: rgb(187, 170, 149);
+    margin-top:14px;
+    color:rgb(107, 84, 53);
+    margin-bottom:14px;
+}
+
+#check{
+    font-size:15px;
+}
+
+button{
+    margin-top:14px;
+    height:35px;
+    width:380px;
+    color:white;
+    background-color:rgb(107, 84, 53);
+    border:none;
+    font-size:13px;
+}
+
+#login{
+    text-decoration:none;
+}

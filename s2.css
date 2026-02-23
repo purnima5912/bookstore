@@ -1,0 +1,132 @@
+body{
+    margin:0;
+}
+
+nav{
+    background-color:rgb(64, 47, 24);
+}
+nav ul{
+    list-style:none;
+    display: flex;
+    gap:60px;
+    justify-content:center;
+    padding:18px 0;
+    margin:0;
+}
+
+nav a{
+    color:white;
+    font-size:25px;
+    text-decoration:none;
+}
+
+.top{
+    position:relative;
+    color:rgb(91, 68, 39);  
+    padding-left:120px;
+    height:250px;
+}
+
+p{
+    margin-top:43px;
+    font-size:5px;
+}
+
+#book1{
+    margin:0;
+    margin-top:4px;
+    font-size:30px;
+    font-weight:700;
+}
+
+#book1 span{
+    display:block;
+}
+
+#book2{
+    margin-top:25px;
+    font-size:15px;
+}
+
+#book2 span{
+    display:block;
+}
+
+#image{
+    position:absolute;
+    top:7%;
+    left:59%;
+    height:230px;
+    width:550px;
+}
+
+button{
+    margin-top:10px;
+    color:white;
+    background-color:rgb(64, 47, 24);
+    height:35px;
+    width:150px;
+    border-radius:5px;
+}
+
+#book1{
+   height:200px;
+   width:100px;
+   object-fit:contain;
+}
+
+.bookshelf{
+    background-color:rgb(247,221,183);
+}
+
+.below{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+}
+
+.book{
+    width:180px;
+    padding:15px;
+    background-color:rgb(250, 226, 195);
+    border-radius:8px;
+}
+
+.book img{
+    height:200px;
+    width:180px;
+}
+
+#sellers{
+    text-align:center;
+    color:rgb(64, 47, 24);
+    font-size:40px;
+    text-decoration:rgb(64, 47, 24)underline;
+}
+
+#one{
+    color:rgb(64, 47, 24);
+    font-weight:bold;
+    font-size:20px;
+    display:block;
+}
+
+#two{
+    display:block;
+    margin-top:3px;
+}
+
+#three{
+    color:blue;
+    display:block;
+    margin-top:3px;
+    margin-bottom:5px;
+}
+
+#but{
+    margin-left:45%;
+    margin-top:2%;
+    background-color:white;
+    color:black;
+
+}
