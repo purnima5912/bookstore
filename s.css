@@ -69,7 +69,7 @@
 .top{
     position:absolute;
     top:250px;
-    left:300px;
+    left:230px;
     width:800px;
     z-index:2;
    box-shadow:
@@ -81,7 +81,7 @@
     background:white;
     z-index:3;
     top:250px;
-    left:300px;
+    left:230px;
     height:535px;
     width:370px;
 }
